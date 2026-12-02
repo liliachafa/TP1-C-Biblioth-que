@@ -7,7 +7,7 @@
 
 Date::Date(int month, int day, int year) : month_(month), day_(day), year_(year) {}
 
-//Getters et Setters
+//Getters
 
 int Date::month() const {
 	return month_;
